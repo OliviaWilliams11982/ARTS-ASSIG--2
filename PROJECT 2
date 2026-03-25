@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- 
+Name: Olivia Williams
+Date: March 25, 2026
+Project: Assignment #2 - The Digital Profile
+Objective: Create a professional personal profile page using HTML5 structure, semantic tags, and inline styling.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project 2: Olivia Williams</title>
+</head>
+<body>
+<!-- Header Section -->
+<header>
+<h1 style="color: rgb(34, 139, 34);">Olivia Williams</h1>
+</header>
+<!-- Main Content Container -->
+<div style="background-color: #f4f4f4; padding: 15px;">
+<!-- Bio Section -->
+<p>
+I am an aspiring web developer with a passion for creating clean and user-friendly websites. 
+My <span style="text-decoration: underline; border-bottom: 2px solid hsl(200, 70%, 50%);">
+Primary Goal</span> is to build modern web applications that solve real-world problems.
+</p>
+<!-- Skills Section -->
+<h2>Skills</h2>
+<ul>
+ <li>HTML5</li>
+<li>CSS3</li>
+<li>JavaScript Basics</li>
+<li>Problem Solving</li>
+</ul>
+<!-- Experience Section -->
+<h2>Experience</h2>
+ <ol>
+ <li>Completed Introduction to Web Development Course (2025)</li>
+<li>Built Personal Portfolio Website Project (2026)</li>
+</ol>
+</div>
+</body>
+</html>
